@@ -367,4 +367,29 @@ APLIKACJE = [
         ],
         "uwaga": "Bez reklam, bez zakupów w aplikacji, bez internetu. PEGI 7.",
     },
+    {
+        "slug": "trasa", "pakiet": "pl.leokodum.trasa", "nazwa": "Trasa", "tag": "Dla kierowców", "ikona": "ikona-trasa.png?v=1",
+        "status": "wewnetrzny",
+        "krotko": "Radio internetowe i podcasty w samochodzie — grają przy zgaszonym ekranie telefonu.",
+        "wstep": "Radio internetowe i podcasty do auta. Trasa gra przy zgaszonym ekranie, pokazuje tytuł utworu na radiu samochodowym i słucha przycisków na kierownicy.",
+        "sekcje": [
+            ("Tysiące stacji", [
+                "Popularne polskie stacje, gatunki i wyszukiwarka; można też dodać własny adres strumienia.",
+                "Ulubione pod ręką — „następny” i „poprzedni” na kierownicy przełączają między nimi.",
+            ]),
+            ("W każdym aucie", [
+                "Radio z Bluetooth: tytuł, wykonawca i stacja na ekranie radia, przyciski na kierownicy.",
+                "Android Auto: ulubione, popularne, gatunki, podcasty i wyszukiwanie głosowe.",
+                "Starsze radio z AUX: tryb auta z dużymi przyciskami na telefonie.",
+            ]),
+            ("Podcasty", [
+                "Wyszukiwanie i subskrypcje, Trasa pamięta, w którym miejscu przerwano słuchanie.",
+            ]),
+            ("Bez niespodzianek", [
+                "Gra przy zgaszonym ekranie i sama łączy się ponownie po utracie zasięgu.",
+                "Po połączeniu z wybranym autem może sama wznowić ostatnią stację.",
+            ]),
+        ],
+        "uwaga": "Bez reklam, bez kont i logowania. Stacje pochodzą z publicznego katalogu radio-browser.info.",
+    },
 ]

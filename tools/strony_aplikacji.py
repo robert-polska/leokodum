@@ -13,7 +13,7 @@ KORZEN = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 e = html.escape
 ADRES = "https://leokodum.pl/"
 # Strony, których nie ma jeszcze na głównej — nie trafiają do sitemap.xml.
-UKRYTE = {"matlogika"}
+UKRYTE = {"matlogika", "trasa"}
 GRY = {"kafelki", "test-iq", "matlogika", "minus34"}
 
 
