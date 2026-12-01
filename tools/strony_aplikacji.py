@@ -13,7 +13,7 @@ KORZEN = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 e = html.escape
 ADRES = "https://leokodum.pl/"
 # Strony, których nie ma jeszcze na głównej — nie trafiają do sitemap.xml.
-UKRYTE = {"matlogika", "trasa"}
+UKRYTE = {"matlogika", "trasa", "blisko"}
 GRY = {"kafelki", "test-iq", "matlogika", "minus34"}
 
 
@@ -181,6 +181,8 @@ def testuj():
     karty = []
     # najpierw test zamknięty (grupa), potem testy wewnętrzne (na e-mail)
     for app in sorted(APLIKACJE, key=lambda a: a["status"] != "test"):
+        if app.get("bez_testuj"):  # np. Blisko: test tylko w rodzinie
+            continue
         if app["status"] == "test":
             przyciski = (f'<a class="btn" href="https://play.google.com/apps/testing/{app["pakiet"]}" target="_blank" rel="noopener">Zostań testerem</a>'
                          f'<a class="btn ghost" href="https://play.google.com/store/apps/details?id={app["pakiet"]}" target="_blank" rel="noopener">Pobierz ze Sklepu</a>')

@@ -392,4 +392,28 @@ APLIKACJE = [
         ],
         "uwaga": "Bez reklam, bez kont i logowania. Stacje pochodzą z publicznego katalogu radio-browser.info.",
     },
+    {
+        "slug": "blisko", "pakiet": "pl.leokodum.blisko", "nazwa": "Blisko", "tag": "Dla rodziców", "ikona": "ikona-blisko.png?v=1",
+        "status": "wewnetrzny", "bez_testuj": True,
+        "krotko": "Rodzic widzi, gdzie są dzieci — jawnie, za zgodą i z szyfrowaniem od telefonu do telefonu.",
+        "wstep": "Blisko to aplikacja rodzicielska do udostępniania lokalizacji w rodzinie. Rodzic widzi na mapie swoje dzieci, a dziecko wie, że jego lokalizację widzą rodzice — telefon pokazuje to stałym powiadomieniem.",
+        "sekcje": [
+            ("Dla rodzica", [
+                "Mapa z pozycją, baterią i czasem ostatniego raportu każdego dziecka.",
+                "„Pokaż teraz” — prośba o świeżą pozycję.",
+                "Historia pobytów z wybranego dnia: trasa i miejsca, w których telefon był dłużej.",
+                "Powiadomienia, gdy telefon dziecka wyłączy lokalizację, zostanie wyłączony albo długo milczy.",
+            ]),
+            ("Jawnie i za zgodą", [
+                "Każda osoba dołącza sama, skanując kod QR rodzica na swoim telefonie.",
+                "Telefon udostępniający lokalizację zawsze pokazuje powiadomienie; aplikacja się nie ukrywa.",
+                "Dziecko widzi tylko siebie, rodzic widzi całą rodzinę.",
+            ]),
+            ("Prywatność", [
+                "Pozycje są szyfrowane na telefonie kluczem rodziny; serwer przechowuje tylko szyfrogramy.",
+                "Historia jest kasowana z serwera po 30 dniach.",
+            ]),
+        ],
+        "uwaga": "Bez reklam, bez kont i haseł. Aplikacja służy do nadzoru rodzicielskiego, nie do śledzenia dorosłych bez ich wiedzy.",
+    },
 ]

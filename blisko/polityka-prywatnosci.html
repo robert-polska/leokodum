@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blisko — polityka prywatności</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 720px; margin: 0 auto; padding: 24px 16px; line-height: 1.6; color: #10233a; background: #f5f9fc; }
+  h1 { color: #1f5f8b; }
+  h2 { margin-top: 1.6em; font-size: 1.15em; }
+  .meta { color: #6e8296; font-size: .9em; }
+  td, th { text-align: left; vertical-align: top; padding: 4px 8px; border-bottom: 1px solid #dde7ef; }
+  table { border-collapse: collapse; width: 100%; font-size: .95em; }
+  .wroc { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 0 0 20px; font-size: .95em; }
+  .wroc a { color: inherit; font-weight: 600; text-decoration: none; border-bottom: 1px solid currentColor; opacity: .8; }
+  .wroc a:hover { opacity: 1; }
+  .wroc.dol { margin: 32px 0 0; padding-top: 16px; border-top: 1px solid rgba(0,0,0,.12); }
+</style>
+</head>
+<body>
+<nav class="wroc"><a href="./">← O aplikacji</a><a href="../#aplikacje">Wszystkie aplikacje</a><a href="../">Strona główna</a></nav>
+<h1>Blisko — polityka prywatności</h1>
+<p class="meta">Wydawca: LeoKodum · kontakt: leokodum@mail.com · obowiązuje od 1 grudnia 2026 r.</p>
+
+<p>Blisko to aplikacja rodzicielska do udostępniania lokalizacji w rodzinie: rodzic widzi na mapie swoje dzieci (i innych rodziców w tej samej rodzinie), a dziecko widzi tylko siebie. Aplikacja nie ma kont, haseł, reklam ani bibliotek analitycznych. Poniżej opisujemy, jakie dane przetwarza i dlaczego.</p>
+
+<h2>Zgoda i jawność</h2>
+<p>Do rodziny dołącza się wyłącznie na własnym telefonie, skanując kod QR pokazany przez rodzica i potwierdzając udostępnianie lokalizacji. Telefon, który udostępnia lokalizację, przez cały czas pokazuje powiadomienie. Aplikacja służy do nadzoru rodzicielskiego nad dziećmi; nie wolno jej używać do śledzenia innych osób bez ich wiedzy.</p>
+
+<h2>Jakie dane wysyła telefon</h2>
+<table>
+<tr><th>Dane</th><th>Po co</th></tr>
+<tr><td>Pozycja (dokładna i przybliżona), jej dokładność i czas</td><td>Pokazanie członka rodziny na mapie, „Pokaż teraz”, historia pobytów.</td></tr>
+<tr><td>Imię wpisane w aplikacji, poziom baterii, ładowanie, stan lokalizacji, uprawnień i ochrony przed odinstalowaniem</td><td>Karta osoby u rodzica i alarmy (np. wyłączona lokalizacja, niski poziom baterii).</td></tr>
+<tr><td>Zdarzenia: wyłączenie telefonu, tryb samolotowy, wyłączenie lokalizacji</td><td>Powiadomienia dla rodziców.</td></tr>
+</table>
+<p><strong>Wszystkie powyższe dane są szyfrowane na telefonie</strong> (AES-256-GCM) kluczem rodziny, zanim opuszczą urządzenie. Klucz przechodzi tylko przez kod QR przy dołączaniu — nie zna go serwer ani LeoKodum. Odczytać je mogą wyłącznie telefony tej samej rodziny.</p>
+
+<h2>Serwer LeoKodum</h2>
+<p>Serwer przekazuje zaszyfrowane wpisy między telefonami rodziny. Przechowuje: losowy identyfikator rodziny i urządzenia, skrót tokenu dostępu, rolę (rodzic/dziecko), token powiadomień, czas ostatniego kontaktu oraz zaszyfrowane wpisy. Zaszyfrowane wpisy są usuwane po 30 dniach. Serwer, jak każdy serwer internetowy, widzi adres IP łączącego się telefonu. Usunięcie telefonu z rodziny lub opuszczenie rodziny kasuje jego dane z serwera.</p>
+
+<h2>Usługi zewnętrzne</h2>
+<table>
+<tr><th>Usługa</th><th>Co otrzymuje</th></tr>
+<tr><td>Google Firebase Cloud Messaging</td><td>Token powiadomień telefonu i puste „budziki” (np. prośba o świeżą pozycję). Nie zawierają pozycji ani treści alarmu.</td></tr>
+<tr><td>Usługi lokalizacyjne Google Play na telefonie</td><td>Ustalanie pozycji przez system Android, na zasadach Google.</td></tr>
+<tr><td>Serwery map OpenStreetMap</td><td>Pobieranie fragmentów mapy oglądanego obszaru (widzą adres IP i wyświetlany obszar mapy).</td></tr>
+</table>
+
+<h2>Dane w telefonie</h2>
+<p>Dane członkostwa w rodzinie są zapisane w telefonie zaszyfrowane kluczem z systemowego magazynu kluczy Android. Znikają po opuszczeniu rodziny lub odinstalowaniu aplikacji.</p>
+
+<h2>Uprawnienia</h2>
+<p>Lokalizacja, także w tle (raporty, gdy aplikacja jest zamknięta), powiadomienia, uruchamianie po włączeniu telefonu oraz — opcjonalnie, na telefonie dziecka — administrator urządzenia, wyłącznie po to, by utrudnić odinstalowanie aplikacji bez wiedzy rodzica. Administrator urządzenia nie daje aplikacji żadnych innych uprawnień.</p>
+
+<h2>Dzieci</h2>
+<p>Aplikacja jest przeznaczona dla rodziców. Na telefonie dziecka instaluje ją i konfiguruje rodzic, w obecności dziecka; dziecko widzi wtedy, że jego lokalizacja jest udostępniana rodzicom. LeoKodum nie wykorzystuje danych dzieci w żadnym innym celu.</p>
+
+<h2>Twoje prawa</h2>
+<p>Możesz w każdej chwili usunąć telefon z rodziny (rodzic) lub opuścić rodzinę — dane zostaną skasowane z serwera. Pytania i żądania dotyczące danych: leokodum@mail.com.</p>
+<nav class="wroc dol"><a href="./">← O aplikacji</a><a href="../#aplikacje">Wszystkie aplikacje</a><a href="../">Strona główna</a></nav>
+</body>
+</html>
