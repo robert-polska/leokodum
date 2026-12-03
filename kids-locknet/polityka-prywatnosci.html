@@ -26,10 +26,10 @@
 <p>Żadnych. Nie ma kont ani logowania, chmury ani zdalnego sterowania. Aplikacja nie ma uprawnienia dostępu do internetu i nie zawiera reklam ani bibliotek analitycznych.</p>
 
 <h2>VPN</h2>
-<p>Aplikacja używa systemowej usługi VpnService, żeby zablokować internet. Lokalny tunel przejmuje ruch sieciowy telefonu i go odrzuca. Ruch nie jest odczytywany, zapisywany ani przesyłany na żaden serwer. Na czas odblokowania tunel jest wyłączany.</p>
+<p>Aplikacja używa systemowej usługi VpnService, żeby zablokować internet. Lokalny tunel przejmuje ruch sieciowy telefonu i go odrzuca. Ruch nie jest odczytywany, zapisywany ani przesyłany na żaden serwer. Na czas odblokowania tunel jest wyłączany. Wyjątek: gdy na telefonie jest zainstalowana aplikacja Blisko albo nadzór Google Family Link, te aplikacje oraz usługi Google Play (Google Play Services i Google Services Framework, którymi przychodzą ich powiadomienia i polecenia rodzica) łączą się zwykłą siecią, obok tunelu. Kids LockNet nie widzi i nie przetwarza tego ruchu.</p>
 
 <h2>Usługa dostępności</h2>
-<p>Gdy blokada jest włączona, usługa dostępności sprawdza, która aplikacja jest na wierzchu, i czyta teksty na ekranach ustawień. Dzięki temu rozpoznaje próby wyłączenia ochrony oraz przełączniki hotspotu. Przy włączonym udostępnianiu internetu usługa sama przełącza je w ustawieniach. Odczytane informacje są używane tylko w danej chwili: nie są zapisywane ani nikomu przekazywane. Rodzic włącza tę usługę po przeczytaniu informacji w aplikacji i wyrażeniu zgody.</p>
+<p>Gdy blokada jest włączona albo ustawiony jest PIN rodzica, usługa dostępności sprawdza, która aplikacja jest na wierzchu, i czyta teksty na ekranach ustawień. Dzięki temu rozpoznaje próby wyłączenia ochrony oraz przełączniki hotspotu. Przy włączonym udostępnianiu internetu usługa sama przełącza je w ustawieniach. Odczytane informacje są używane tylko w danej chwili: nie są zapisywane ani nikomu przekazywane. Rodzic włącza tę usługę po przeczytaniu informacji w aplikacji i wyrażeniu zgody.</p>
 
 <h2>Administrator urządzenia</h2>
 <p>Uprawnienie administratora służy wyłącznie do utrudnienia odinstalowania aplikacji bez PIN-u rodzica. Aplikacja nie używa go do odczytu danych ani zmiany ustawień telefonu.</p>
