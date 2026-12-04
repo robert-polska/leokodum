@@ -20,7 +20,7 @@
 <body>
 <nav class="wroc"><a href="./">← O aplikacji</a><a href="../#aplikacje">Wszystkie aplikacje</a><a href="../">Strona główna</a></nav>
 <h1>Styl Jazdy — polityka prywatności</h1>
-<p class="meta">Wydawca: LeoKodum · kontakt: leokodum@mail.com · obowiązuje od 5 listopada 2026 r.</p>
+<p class="meta">Wydawca: LeoKodum · kontakt: leokodum@mail.com · obowiązuje od 4 grudnia 2026 r.</p>
 
 <p>Styl Jazdy ocenia styl jazdy kierowców, mierzy przyspieszenie 0–100 km/h, przeciążenia i średnią prędkość na odcinkowym pomiarze prędkości (OPP). Aplikacja nie ma kont użytkowników, logowania, reklam ani bibliotek analitycznych. Poniżej opisujemy, jakie dane przetwarza i dlaczego.</p>
 
@@ -36,9 +36,10 @@
 <h2>Dane wysyłane na serwer</h2>
 <table>
 <tr><th>Co</th><th>Kiedy i po co</th></tr>
-<tr><td>Pozycja (w przybliżeniu do miejsca, w którym jesteś)</td><td>Tylko po użyciu „Pobierz odcinki z okolicy” — serwer zwraca znane odcinki OPP w promieniu do 300 km. Pozycja z zapytania nie jest zapisywana.</td></tr>
+<tr><td>Pozycja (zaokrąglona do ok. 1 km)</td><td>Przy pobieraniu odcinków OPP z okolicy: po użyciu „Pobierz odcinki z okolicy” oraz automatycznie najwyżej raz na dobę podczas jazdy. Serwer zwraca znane odcinki OPP w promieniu do 300 km. Pozycja z zapytania nie jest zapisywana.</td></tr>
+<tr><td>Twoje odcinki OPP: współrzędne początku i końca, kierunek, długość, limit prędkości, wersja aplikacji i losowy identyfikator instalacji</td><td>Automatycznie, gdy aplikacja zapamięta nowy odcinek. Trafiają do wspólnej bazy odcinków (tej samej, z której korzysta aplikacja OPP Assist), żeby inni kierowcy dostawali ostrzeżenia. Odcinek jest pokazywany innym dopiero, gdy zgłosi go kilku kierowców. Identyfikator instalacji jest losowy i służy tylko do liczenia tych zgłoszeń. Wysyłanie można wyłączyć w zakładce OPP („Udostępniaj moje odcinki”).</td></tr>
 </table>
-<p>Serwer to usługa bazodanowa Supabase z centrum danych w Unii Europejskiej (Irlandia). Transmisja jest szyfrowana (HTTPS). Twoje wyniki, odcinki i korekty limitów nie są wysyłane.</p>
+<p>Serwer to usługa bazodanowa Supabase z centrum danych w Unii Europejskiej (Irlandia). Transmisja jest szyfrowana (HTTPS). Nie wysyłamy wyników jazd, imion kierowców, nazw samochodów, tras, czasów przejazdów, prędkości ani Twoich korekt limitów.</p>
 
 <h2>Android Auto i komunikaty głosowe</h2>
 <p>Na ekranie auta (Android Auto) aplikacja pokazuje te same dane, które liczy telefon; nic dodatkowego nie jest zbierane. Komunikaty głosowe tworzy syntezator mowy zainstalowany w telefonie.</p>
