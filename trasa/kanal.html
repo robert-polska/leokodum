@@ -1,0 +1,40 @@
+<!doctype html><html><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Trasa: odtwarzacz kanałów</title>
+<style>html,body{margin:0;height:100%;background:#000;overflow:hidden}#p{position:absolute;inset:0;width:100%;height:100%}</style>
+</head><body><div id="p"></div>
+<script>
+var player=null, items=[], step=0;
+// strona dla aplikacji Trasa (LeoKodum): sterowanie przez obiekt Trasa z aplikacji
+function onYouTubeIframeAPIReady(){ if(window.Trasa){Trasa.ready();} }
+function make(it){
+  if(player){ try{player.destroy();}catch(e){} player=null; document.body.innerHTML='<div id="p"></div>'; }
+  var vars={autoplay:1,playsinline:1,rel:0,fs:0,origin:'https://leokodum.pl'};
+  var o={width:'100%',height:'100%',playerVars:vars,
+    events:{onReady:function(e){e.target.playVideo();},
+            onStateChange:function(e){Trasa.state(e.data);},
+            onError:function(e){ console.log('onError '+e.data+' '+JSON.stringify(it)); next(e.data); }}};
+  if(it.video){ o.videoId=it.video; } else { vars.listType='playlist'; vars.list=it.list; }
+  player=new YT.Player('p',o);
+  // pusta lista: odtwarzacz milczy bez błędu, więc po chwili próbujemy następnej
+  var mine=player; setTimeout(function(){ if(player===mine&&(!player.getPlayerState||[1,2,3].indexOf(player.getPlayerState())<0)){next(0);} },15000);
+}
+function next(code){
+  step++;
+  if(step<items.length){ if(items[step].list&&items[step].list.indexOf('UULV')!==0){Trasa.uploads();} make(items[step]); } else { Trasa.error(code); }
+}
+// live: film bieżącej transmisji, '' gdy kanał nie nadaje, null gdy nie wiadomo (brak sieci)
+function playChannel(rest, live){
+  items=[];
+  if(live){ items.push({video:live}); }
+  if(live===null){ items.push({list:'UULV'+rest}); }
+  items.push({list:'UULF'+rest},{list:'UU'+rest});
+  step=0; if(!items[0].video&&items[0].list.indexOf('UULV')!==0){Trasa.uploads();} make(items[0]);
+}
+function pause(){ if(player&&player.pauseVideo){player.pauseVideo();} }
+function resume(){ if(player&&player.playVideo){player.playVideo();} }
+</script>
+<script src="https://www.youtube.com/iframe_api"></script>
+</body></html>
