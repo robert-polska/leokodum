@@ -274,6 +274,35 @@ APLIKACJE = [
         "uwaga": "Blokadę da się obejść, np. przez tryb awaryjny lub reset telefonu. Zapomnianego PIN-u nie da się przywrócić. Podczas rozmów ekran pozostaje odsłonięty, a na nakładce jest przycisk połączenia alarmowego.",
     },
     {
+        "slug": "szatnia-pro", "pakiet": "pl.leokodum.szatniapro", "nazwa": "Szatnia Pro", "tag": "Dla trenerów piłki nożnej", "ikona": "ikona-szatniapro.png?v=1",
+        "status": "wewnetrzny", "film": "O35yNIdf53Q",
+        "krotko": "Asystent trenera piłkarskiego: kadra, powołania, tablica taktyczna i mecz na żywo z kamerami.",
+        "zrzuty": zrzuty("szatnia-pro/sklep", [
+            ("1-powolania.png", "Powołania przez WhatsApp lub SMS"), ("2-tablica.png", "Tablica: podania, biegi, rywale"),
+            ("3-strzelec.png", "Gol: wybór strzelca i asysty"), ("4-mecz.png", "Mecz na żywo z kamerami"),
+            ("5-analizy.png", "Forma, frekwencja, strzelcy"), ("6-kadra.png", "Kadra drużyny"),
+        ]),
+        "wstep": "Wszystko, czego potrzebuje trener piłki nożnej: od drużyn dzieci grających 5×5 po seniorów w składzie 11×11. Kadra, treningi, powołania, tablica taktyczna, a w meczu telefon trenera steruje dwiema kamerami.",
+        "sekcje": [
+            ("Kadra i powołania", [
+                "Zawodnicy z numerem, pozycją i kontaktem, obecność na treningach jednym dotknięciem.",
+                "Gotowa wiadomość z powołaniem: data, zbiórka, strój. Wysyłasz sam przez WhatsApp lub SMS.",
+            ]),
+            ("Tablica taktyczna", [
+                "Formacje dla 5×5, 7×7, 9×9 i 11×11, rywale i piłka.",
+                "Strzałki podań, biegów i prowadzenia piłki, gotowa tablica do udostępnienia.",
+            ]),
+            ("Mecz na żywo", [
+                "Telefon trenera jest pilotem dwóch kamer 4K na statywie, bez internetu.",
+                "Gol ze strzelcem i asystą, zmiany i rzuty jednym dotknięciem. Wynik, statystyki i minuty liczą się same.",
+            ]),
+            ("Prywatność", [
+                "Bez kont i reklam. Dane drużyny i nagrania zostają w telefonach.",
+            ]),
+        ],
+        "uwaga": "Abonament przez Google Play: pierwsze 7 dni za darmo, potem miesięcznie albo rocznie. Darmowe wersje: Szatnia i Filmagia.",
+    },
+    {
         "slug": "styl-jazdy", "pakiet": "pl.leokodum.styljazdy", "nazwa": "Styl Jazdy", "tag": "Dla kierowców", "ikona": "ikona-styljazdy.png?v=1",
         "status": "test",
         "krotko": "Ocena stylu jazdy kierowców w rodzinie lub firmie w skali 0–100.",
