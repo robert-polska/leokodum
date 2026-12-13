@@ -20,7 +20,7 @@
 <body>
 <nav class="wroc"><a href="./">← O aplikacji</a><a href="../#aplikacje">Wszystkie aplikacje</a><a href="../">Strona główna</a></nav>
 <h1>OPP Assist — polityka prywatności</h1>
-<p class="meta">Wydawca: LeoKodum · kontakt: leokodum@mail.com · obowiązuje od 25 października 2026 r. (aktualizacja: automatyczne udostępnianie odcinków)</p>
+<p class="meta">Wydawca: LeoKodum · kontakt: leokodum@mail.com · obowiązuje od 13 grudnia 2026 r. (aktualizacja: 14-dniowy okres z oficjalnymi odcinkami GITD)</p>
 
 <p>OPP Assist pomaga kierowcy pilnować średniej prędkości na odcinkowym pomiarze prędkości (OPP). Aplikacja nie ma kont użytkowników, logowania, reklam ani bibliotek analitycznych. Poniżej opisujemy dokładnie, jakie dane przetwarza i dlaczego.</p>
 
@@ -36,6 +36,7 @@
 <tr><td>Współrzędne odcinka OPP (początek, koniec), kierunek, długość, limit, wersja aplikacji, anonimowy identyfikator kierowcy</td><td>Automatycznie, gdy aplikacja zapamięta nowy odcinek (po pierwszym pełnym przejeździe) — żeby inni kierowcy mogli pobrać odcinki w swojej okolicy. Można to wyłączyć w menu ⋮ → „Udostępniaj moje odcinki”. Identyfikator jest losowy, nie jest powiązany z telefonem, kontem ani osobą; służy wyłącznie do liczenia, ilu różnych kierowców zgłosiło dany odcinek.</td></tr>
 <tr><td>Pozycja (w przybliżeniu do miejsca, w którym jesteś)</td><td>Przy pobieraniu odcinków z okolicy wysyłane jest zapytanie z bieżącą pozycją; serwer zwraca odcinki w promieniu do 150 km. Pozycja z zapytania nie jest zapisywana.</td></tr>
 <tr><td>Twoje zapamiętane odcinki, chronione tajnym kodem synchronizacji</td><td>Synchronizacja między Twoimi telefonami. Dostęp do nich ma tylko ten, kto zna kod (jest wyświetlany w aplikacji w „Synchronizacja telefonów”). Kod jest losowy i nie identyfikuje osoby.</td></tr>
+<tr><td>Skrót identyfikatora urządzenia (SHA-256 z identyfikatora Androida z solą aplikacji)</td><td>Przy pierwszym pobraniu oficjalnych odcinków GITD w wersji darmowej. Służy wyłącznie do ochrony przed nadużyciami: serwer zapisuje skrót i datę startu, żeby 14-dniowy okres z odcinkami GITD przysługiwał jeden raz na telefon, także po ponownej instalacji. Sam identyfikator Androida nie jest wysyłany, a ze skrótu nie da się go odtworzyć ani ustalić, do kogo należy telefon.</td></tr>
 </table>
 <p>Serwer to usługa bazodanowa Supabase z centrum danych w Unii Europejskiej (Irlandia). Transmisja jest szyfrowana (HTTPS). Dane nie są sprzedawane ani przekazywane innym podmiotom.</p>
 
