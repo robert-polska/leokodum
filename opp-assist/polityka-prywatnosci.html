@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>OPP Assist — polityka prywatności</title>
+<title>OPP Assist: polityka prywatności</title>
 <style>
   body { font-family: system-ui, sans-serif; max-width: 720px; margin: 0 auto; padding: 24px 16px; line-height: 1.6; color: #10233a; background: #f5f9fc; }
   h1 { color: #1f5f8b; }
@@ -19,32 +19,42 @@
 </head>
 <body>
 <nav class="wroc"><a href="./">← O aplikacji</a><a href="../#aplikacje">Wszystkie aplikacje</a><a href="../">Strona główna</a></nav>
-<h1>OPP Assist — polityka prywatności</h1>
-<p class="meta">Wydawca: LeoKodum · kontakt: leokodum@mail.com · obowiązuje od 13 grudnia 2026 r. (aktualizacja: 14-dniowy okres z oficjalnymi odcinkami GITD)</p>
+<h1>OPP Assist: polityka prywatności</h1>
+<p class="meta">Wydawca: LeoKodum · kontakt: leokodum@mail.com · obowiązuje od 15 grudnia 2026 r. (wersja aplikacji 0.18.2: udostępnianie i synchronizacja tylko za zgodą, pozycja zaokrąglona, okresy przechowywania)</p>
 
-<p>OPP Assist pomaga kierowcy pilnować średniej prędkości na odcinkowym pomiarze prędkości (OPP). Aplikacja nie ma kont użytkowników, logowania, reklam ani bibliotek analitycznych. Poniżej opisujemy dokładnie, jakie dane przetwarza i dlaczego.</p>
+<p>OPP Assist pomaga kierowcy pilnować średniej prędkości na odcinkowym pomiarze prędkości (OPP). Aplikacja nie ma kont użytkowników, logowania, reklam ani bibliotek analitycznych. Poniżej opisujemy, jakie dane przetwarza, po co i jak długo.</p>
+
+<h2>Administrator danych</h2>
+<p>Administratorem danych jest wydawca aplikacji LeoKodum, kontakt: leokodum@mail.com. W sprawach danych osobowych pisz na ten adres.</p>
 
 <h2>Lokalizacja (GPS)</h2>
-<p>Aplikacja korzysta z dokładnej lokalizacji, żeby mierzyć przejechaną drogę i czas, wykrywać zapamiętane odcinki pomiarowe oraz dawać sygnał przed wjazdem na odcinek. Lokalizacja jest używana także wtedy, gdy ekran jest wygaszony — działa wtedy usługa z widocznym powiadomieniem „OPP Assist”, którą można w każdej chwili wyłączyć przyciskiem „Zakończ”. Historia przejazdów, trasy ani prędkości <strong>nie są wysyłane</strong> nigdzie — pomiar odbywa się w telefonie.</p>
+<p>Aplikacja korzysta z dokładnej lokalizacji, żeby mierzyć przejechaną drogę i czas, wykrywać zapamiętane odcinki pomiarowe i dawać sygnał przed wjazdem na odcinek. Robi to także wtedy, gdy aplikacja jest zamknięta lub nieużywana (np. przy pomiarze włączanym z ekranu auta albo przy wygaszonym ekranie): działa wtedy usługa z widocznym powiadomieniem „OPP Assist”, którą wyłączysz przyciskiem „Zakończ”. Historia przejazdów, trasy ani prędkości <strong>nie są wysyłane</strong> nigdzie, pomiar odbywa się w telefonie.</p>
 
 <h2>Dane zapisywane w telefonie</h2>
-<p>Zapamiętane odcinki (współrzędne początku i końca, kierunek, długość, wybrany limit prędkości) oraz ustawienia aplikacji. Znikają po odinstalowaniu aplikacji lub wyczyszczeniu jej danych.</p>
+<p>Zapamiętane odcinki (współrzędne początku i końca, kierunek, długość, wybrany limit) oraz ustawienia aplikacji. Znikają po odinstalowaniu aplikacji lub wyczyszczeniu jej danych. Do kopii zapasowej Google trafiają zapamiętane odcinki, bez kodu synchronizacji, danych subskrypcji i okresu próbnego.</p>
 
 <h2>Dane wysyłane na serwer</h2>
 <table>
-<tr><th>Co</th><th>Kiedy i po co</th></tr>
-<tr><td>Współrzędne odcinka OPP (początek, koniec), kierunek, długość, limit, wersja aplikacji, anonimowy identyfikator kierowcy</td><td>Automatycznie, gdy aplikacja zapamięta nowy odcinek (po pierwszym pełnym przejeździe) — żeby inni kierowcy mogli pobrać odcinki w swojej okolicy. Można to wyłączyć w menu ⋮ → „Udostępniaj moje odcinki”. Identyfikator jest losowy, nie jest powiązany z telefonem, kontem ani osobą; służy wyłącznie do liczenia, ilu różnych kierowców zgłosiło dany odcinek.</td></tr>
-<tr><td>Pozycja (w przybliżeniu do miejsca, w którym jesteś)</td><td>Przy pobieraniu odcinków z okolicy wysyłane jest zapytanie z bieżącą pozycją; serwer zwraca odcinki w promieniu do 150 km. Pozycja z zapytania nie jest zapisywana.</td></tr>
-<tr><td>Twoje zapamiętane odcinki, chronione tajnym kodem synchronizacji</td><td>Synchronizacja między Twoimi telefonami. Dostęp do nich ma tylko ten, kto zna kod (jest wyświetlany w aplikacji w „Synchronizacja telefonów”). Kod jest losowy i nie identyfikuje osoby.</td></tr>
-<tr><td>Skrót identyfikatora urządzenia (SHA-256 z identyfikatora Androida z solą aplikacji)</td><td>Przy pierwszym pobraniu oficjalnych odcinków GITD w wersji darmowej. Służy wyłącznie do ochrony przed nadużyciami: serwer zapisuje skrót i datę startu, żeby 14-dniowy okres z odcinkami GITD przysługiwał jeden raz na telefon, także po ponownej instalacji. Sam identyfikator Androida nie jest wysyłany, a ze skrótu nie da się go odtworzyć ani ustalić, do kogo należy telefon.</td></tr>
+<tr><th>Co</th><th>Kiedy, po co i jak długo</th></tr>
+<tr><td>Współrzędne Twojego odcinka OPP (początek, koniec, z dokładnością ok. 1 m), kierunek, długość, limit, wersja aplikacji, pseudonimowy identyfikator kierowcy</td><td>Od wersji 0.18.2 tylko jeśli się zgodzisz (aplikacja pyta przy pierwszym odcinku; zmienisz to w menu ⋮ → „Udostępniaj moje odcinki”). Cel: wspólna baza odcinków dla innych kierowców. Identyfikator jest wyliczany z Twojego kodu synchronizacji i służy do liczenia, ilu różnych kierowców zgłosiło odcinek. Przechowujemy, dopóki odcinek jest potrzebny we wspólnej bazie, albo do Twojej prośby o usunięcie.</td></tr>
+<tr><td>Pozycja zaokrąglona do ok. 1 km</td><td>Przy pobieraniu odcinków z okolicy: po naciśnięciu „Pobierz odcinki” oraz automatycznie najwyżej raz na dobę po uruchomieniu aplikacji. Serwer zwraca odcinki w promieniu 150 km (Pro: 300 km, oficjalne GITD z całego kraju). Pozycja nie jest zapisywana.</td></tr>
+<tr><td>Twoje zapamiętane odcinki pod tajnym kodem synchronizacji</td><td>Od wersji 0.18.2 tylko po włączeniu „Synchronizacja telefonów” (wysłanie lub wklejenie kodu albo „Synchronizuj teraz”). Cel: wspólne odcinki na Twoich telefonach. Dostęp ma tylko ten, kto zna kod. „Wyłącz synchronizację” zmienia kod. Kopia nieużywana przez 12 miesięcy jest usuwana.</td></tr>
+<tr><td>Skrót identyfikatora urządzenia (SHA-256 z identyfikatora Androida z solą aplikacji)</td><td>Przy pierwszym pobraniu oficjalnych odcinków GITD w wersji darmowej, razem z zaokrągloną pozycją. Cel: ochrona przed nadużyciami, żeby 14-dniowy okres z odcinkami GITD przysługiwał raz na telefon. To identyfikator pseudonimowy: sam identyfikator Androida nie jest wysyłany. Serwer zapisuje skrót i datę startu na 12 miesięcy oraz obszary zapytań (siatka ok. 100 km) na 2 dni.</td></tr>
+<tr><td>Token zakupu Google Play (tylko Pro)</td><td>Przy sprawdzaniu subskrypcji, co najwyżej co 12 godzin. Serwer sprawdza token w Google Play i zapisuje token, produkt i datę wygaśnięcia do końca subskrypcji. Po zwrocie lub unieważnieniu wpis jest usuwany przy najbliższym sprawdzeniu, a po wygaśnięciu najpóźniej po kilku dniach.</td></tr>
+<tr><td>Skrót adresu IP</td><td>Przy każdym zapytaniu do serwera, wyłącznie do limitów chroniących przed nadużyciami. Przechowujemy najwyżej 2 dni.</td></tr>
 </table>
-<p>Serwer to usługa bazodanowa Supabase z centrum danych w Unii Europejskiej (Irlandia). Transmisja jest szyfrowana (HTTPS). Dane nie są sprzedawane ani przekazywane innym podmiotom.</p>
+
+<h2>Podstawy prawne</h2>
+<p>Wykonanie usługi, o którą prosisz, czyli pomiar, pobieranie odcinków, synchronizacja i subskrypcja (art. 6 ust. 1 lit. b RODO). Twoja zgoda na udostępnianie odcinków we wspólnej bazie (art. 6 ust. 1 lit. a), którą możesz w każdej chwili wycofać w menu. Prawnie uzasadniony interes wydawcy, czyli ochrona przed nadużyciami i bezpieczeństwo usługi (art. 6 ust. 1 lit. f).</p>
+
+<h2>Odbiorcy danych</h2>
+<p>Dane przechowuje w naszym imieniu Supabase Inc. (baza danych z centrum danych w Unii Europejskiej, Irlandia; ewentualne przekazanie do USA na podstawie standardowych klauzul umownych). Subskrypcję weryfikuje Google (Google Play). Transmisja jest szyfrowana (HTTPS). Danych nie sprzedajemy i nie przekazujemy innym podmiotom.</p>
 
 <h2>Bluetooth i Android Auto</h2>
-<p>Uprawnienie „urządzenia w pobliżu” służy wyłącznie do wykrycia, że telefon połączył się z samochodem — aplikacja wyświetla wtedy pytanie, czy ją uruchomić. Nazwa samochodu nie jest nigdzie zapisywana ani wysyłana. W Android Auto aplikacja pokazuje stan pomiaru na ekranie samochodu.</p>
+<p>Uprawnienie „urządzenia w pobliżu” służy wyłącznie do wykrycia, że telefon połączył się z samochodem. Aplikacja wyświetla wtedy pytanie, czy ją uruchomić. Nazwa samochodu nie jest nigdzie zapisywana ani wysyłana i nie pokazuje się na ekranie blokady. W Android Auto aplikacja pokazuje stan pomiaru na ekranie samochodu.</p>
 
-<h2>Usuwanie danych</h2>
-<p>Odcinki usuniesz w aplikacji (menu ⋮ → Zarządzaj odcinkami); usunięcie dociera też do Twoich połączonych telefonów. Odcinki wysłane do wspólnej bazy są anonimowe — jeśli chcesz usunąć konkretny wpis albo wszystkie dane powiązane z Twoim kodem synchronizacji, napisz na leokodum@mail.com (podaj kod synchronizacji lub współrzędne odcinka).</p>
+<h2>Twoje prawa i usuwanie danych</h2>
+<p>Masz prawo dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania, sprzeciwu, przenoszenia oraz wycofania zgody, a także prawo skargi do Prezesa Urzędu Ochrony Danych Osobowych. Odcinki usuniesz w aplikacji (menu ⋮ → Zarządzaj odcinkami); usunięcie dociera też do połączonych telefonów. Żeby usunąć dane na serwerze (wpisy we wspólnej bazie, kopię synchronizacji), napisz na leokodum@mail.com i podaj kod synchronizacji z „Synchronizacja telefonów” (jeśli zmieniałeś kod, podaj też poprzednie) albo współrzędne odcinków: po nich odnajdziemy Twoje wpisy i usuniemy je w ciągu 30 dni.</p>
 
 <h2>Dzieci</h2>
 <p>Aplikacja jest przeznaczona dla kierowców i nie jest kierowana do dzieci.</p>
