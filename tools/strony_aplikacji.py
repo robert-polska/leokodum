@@ -12,7 +12,7 @@ from aplikacje import APLIKACJE, FORMULARZ, MAIL, TEL, TEL_LINK  # noqa: E402
 KORZEN = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 e = html.escape
 ADRES = "https://leokodum.pl/"
-# Strony, których nie ma jeszcze na głównej — nie trafiają do sitemap.xml.
+# Strony, których nie ma jeszcze na głównej - nie trafiają do sitemap.xml.
 UKRYTE = {"matlogika", "trasa", "blisko"}
 GRY = {"kafelki", "test-iq", "matlogika", "minus34"}
 
@@ -37,7 +37,7 @@ def seo_app(app):
           "description": app["krotko"], "url": url, "image": ikona, "operatingSystem": "Android",
           "applicationCategory": "GameApplication" if app["slug"] in GRY else "UtilitiesApplication",
           "inLanguage": "pl", "author": {"@type": "Organization", "name": "LeoKodum", "url": ADRES}}
-    return f'<meta property="og:title" content="{e(app["nazwa"])} — LeoKodum">\n' + seo(url, app["krotko"], ikona, ld)
+    return f'<meta property="og:title" content="{e(app["nazwa"])} - LeoKodum">\n' + seo(url, app["krotko"], ikona, ld)
 
 
 def sekcje(app):
@@ -85,7 +85,7 @@ def film(app):
     return f"""    <section class="sec">
       <div class="wrap">
         <h2>Film</h2>
-        <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{app['film']}" title="{e(app['nazwa'])} — film" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+        <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{app['film']}" title="{e(app['nazwa'])} - film" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
       </div>
     </section>"""
 
@@ -115,7 +115,7 @@ def strona(app):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(app['nazwa'])} — LeoKodum</title>
+<title>{e(app['nazwa'])} - LeoKodum</title>
 <meta name="description" content="{e(app['krotko'])}">
 {seo_app(app)}
 <link rel="icon" type="image/png" href="../assets/favicon.png">
@@ -201,14 +201,14 @@ def testuj():
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Zostań testerem — LeoKodum</title>
+<title>Zostań testerem - LeoKodum</title>
 <meta name="description" content="Sprawdź aplikacje LeoKodum przed premierą w Google Play. Zgłoś się do testów i pobierz aplikacje.">
-<meta property="og:title" content="Zostań testerem — LeoKodum">
+<meta property="og:title" content="Zostań testerem - LeoKodum">
 {seo(ADRES + "testuj/", "Sprawdź aplikacje LeoKodum przed premierą w Google Play.", ADRES + "assets/og-leokodum.png", duzy=True)}
 <link rel="icon" type="image/png" href="../assets/favicon.png">
 <link rel="stylesheet" href="../assets/style.css?v=8">
 <script>
-// Przeglądarka wbudowana w Facebooka/Messengera/Instagram nie zna logowania Google — przełącz do Chrome.
+// Przeglądarka wbudowana w Facebooka/Messengera/Instagram nie zna logowania Google - przełącz do Chrome.
 (function () {{
   var ua = navigator.userAgent || "";
   var wbudowana = /FBAN|FBAV|FB_IAB|FBIOS|Messenger|Instagram/i.test(ua);

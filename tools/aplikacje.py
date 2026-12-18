@@ -42,9 +42,12 @@ APLIKACJE = [
                 "Stan pomiaru, średnia i podpowiedź na ekranie samochodu.",
                 "Po połączeniu z autem aplikacja pyta, czy ją uruchomić.",
             ]),
-            ("Wspólna baza i kilka telefonów", [
-                "Nowe odcinki są anonimowo udostępniane innym kierowcom (można to wyłączyć), a odcinki z okolicy możesz pobrać.",
-                "Pokazywane są tylko odcinki potwierdzone przez co najmniej dwóch kierowców.",
+            ("Oficjalne odcinki z krajowej bazy", [
+                "Odcinki pochodzą z oficjalnego wykazu odcinkowych pomiarów prędkości Głównego Inspektoratu Transportu Drogowego (GITD), razem z obowiązującymi limitami.",
+                "Kierowcy tylko uzupełniają bazę: przejazdy są anonimowo porównywane z wykazem, a do innych trafiają wyłącznie odcinki z wykazu. Udostępnianie wymaga Twojej zgody.",
+                "Odcinki z okolicy pobierasz jednym przyciskiem. Darmowa wersja pobiera odcinki w promieniu 150 km, wersja płatna nie będzie miała ograniczenia zasięgu.",
+            ]),
+            ("Kilka telefonów", [
                 "Odcinki synchronizują się między Twoimi telefonami po wpisaniu wspólnego kodu.",
             ]),
         ],
@@ -70,6 +73,11 @@ APLIKACJE = [
                 "Cofnij zdejmuje ostatnią bramkę, jeśli kliknąłeś za wcześnie.",
                 "Zegar meczu włączasz i zatrzymujesz jednym dotknięciem, a przytrzymanie go zeruje, np. przed drugą połową.",
                 "Nagrywanie ma osobny przycisk, niezależny od zegara.",
+                "Przybliżanie dwoma palcami, podwójne stuknięcie wraca do 1×.",
+            ]),
+            ("Przerwy, czołówka i zakończenie", [
+                "Przycisk stop pyta: przerwa czy koniec meczu. W przerwie zegar staje, a po wznowieniu film ma planszę „Część 2” i zegar biegnie dalej.",
+                "Na początku filmu 5-sekundowa czołówka z drużynami, a na końcu wynik i plansza LeoKodum.",
             ]),
             ("Tablica do nagranego wcześniej filmu", [
                 "Wybierasz z galerii mecz nagrany bez tablicy i klikasz gole oraz zegar w chwilach, w których dzieją się na filmie.",
@@ -85,8 +93,8 @@ APLIKACJE = [
     {
         "slug": "kafelki", "pakiet": "pl.leokodum.kafelki", "nazwa": "Kafelki", "tag": "Dla przedszkolaków", "ikona": "ikona-kafelki.png?v=2",
         "status": "test",
-        "krotko": "Spokojna, wesoła gra dla dzieci w wieku 3–6 lat: kolory, kształty, liczenie i balony.",
-        "wstep": "Spokojna, wesoła gra dla dzieci w wieku 3–6 lat. Pięć trybów zabawy, a w każdym kafelki z buziami, które kołyszą się i mrugają. Za postępy dziecko dostaje naklejki, rangi i awatary. Tu nie da się przegrać.",
+        "krotko": "Spokojna, wesoła gra dla dzieci w wieku 3-6 lat: kolory, kształty, liczenie i balony.",
+        "wstep": "Spokojna, wesoła gra dla dzieci w wieku 3-6 lat. Pięć trybów zabawy, a w każdym kafelki z buziami, które kołyszą się i mrugają. Za postępy dziecko dostaje naklejki, rangi i awatary. Tu nie da się przegrać.",
         "zrzuty": zrzuty("kafelki/sklep", [
             ("1-menu-916.png", "Menu z pięcioma trybami"), ("2-lap-916.png", "Łap kafelki"),
             ("3-kolory-916.png", "Kolory"), ("4-liczenie-916.png", "Liczenie"),
@@ -95,7 +103,7 @@ APLIKACJE = [
         "sekcje": [
             ("Pięć trybów zabawy", [
                 "<strong>Łap kafelki:</strong> dotknięcie daje konfetti, gwiazdkę i dźwięk jak na cymbałkach, a szybkie łapanie gra melodię.",
-                "<strong>Kolory:</strong> głos prosi „Znajdź niebieski!”, a pomyłka uczy nazwy koloru.",
+                "<strong>Kolory:</strong> szukasz koloru z polecenia, a pomyłka uczy jego nazwy.",
                 "<strong>Liczenie:</strong> cyfry dotykane po kolei, głos liczy razem z dzieckiem, od 3 do 10.",
                 "<strong>Kształty:</strong> kółko, kwadrat, trójkąt, gwiazdka i serduszko.",
                 "<strong>Balony:</strong> kolorowe balony z buziami do przebijania, zanim odlecą.",
@@ -110,6 +118,7 @@ APLIKACJE = [
                 "Trzy poziomy trudności na start: 🐢, 🐇 i 🚀.",
                 "Z kolejnymi poziomami dochodzą nowe kolory i kształty, pływające kafelki, złote kafelki za 3 gwiazdki, odliczanie, a w Balonach wiatr.",
                 "Gra sama dopasowuje tempo do dziecka.",
+                "Lektor nie przeszkadza: milczy, gdy dziecku idzie dobrze, i podpowiada dopiero, gdy coś nie wychodzi.",
             ]),
             ("Dla rodzica", [
                 "Bez reklam, bez zakupów w aplikacji, bez internetu.",
@@ -132,8 +141,8 @@ APLIKACJE = [
         ]),
         "sekcje": [
             ("Trzy zeszyty", [
-                "<strong>Przedszkole (4–6 lat):</strong> 10 zadań z obrazkami, bez limitu czasu, czytane na głos.",
-                "<strong>Szkoła (7–15 lat):</strong> 15 zadań, 60 sekund na każde.",
+                "<strong>Przedszkole (4-6 lat):</strong> 10 zadań z obrazkami, bez limitu czasu, czytane na głos.",
+                "<strong>Szkoła (7-15 lat):</strong> 15 zadań, 60 sekund na każde.",
                 "<strong>Dorośli:</strong> 20 zadań, 45 sekund na każde.",
                 "Szkoła i Dorośli mają osobne pytania, więc nic się między nimi nie powtarza.",
             ]),
@@ -161,7 +170,7 @@ APLIKACJE = [
         "uwaga": "To zabawa inspirowana testami inteligencji. Wynik nie jest diagnozą ani prawdziwym pomiarem IQ.",
     },
     {
-        "slug": "matlogika", "pakiet": "pl.leokodum.matlogika", "nazwa": "Matlogika", "tag": "Dla uczniów klas 1–8", "ikona": "ikona-matlogika.png?v=1",
+        "slug": "matlogika", "pakiet": "pl.leokodum.matlogika", "nazwa": "Matlogika", "tag": "Dla uczniów klas 1-8", "ikona": "ikona-matlogika.png?v=1",
         "status": "sprawdzanie",
         "krotko": "Matematyka i logika bez końca: zadania, ixcoiny, rangi i codzienna skrzynia.",
         "wstep": "Matematyka i logika dla szkoły podstawowej, która nie ma mety. Zadania płyną bez końca, trudność dopasowuje się do dziecka, a za dobre rozwiązania są ixcoiny i coraz wyższe rangi.",
@@ -208,7 +217,8 @@ APLIKACJE = [
         ]),
         "sekcje": [
             ("Trening krok po kroku", [
-                "Aplikacja prowadzi przez kolejne ćwiczenia: przysiady, pompki, deski, wykroki, skoki, mostki i biegi bokiem.",
+                "36 ćwiczeń, po 12 na każdą rangę: przysiady, pompki, deski, wykroki, mostki, skoki, pajacyki, krab, wspinaczka i wiele innych.",
+                "Trening dnia układa się sam, a kolejne dni się nie powtarzają.",
                 "Każde ćwiczenie ma obrazek z poprawną techniką, więc od razu widać, jak je zrobić.",
                 "Przy każdym ćwiczeniu odliczanie czasu i podpowiedź, co będzie dalej.",
                 "Drugi trening tego samego dnia daje połowę diamencików, a kolejne liczą się już tylko do formy.",
@@ -217,6 +227,14 @@ APLIKACJE = [
                 "Diamenciki za każdy zaliczony trening i mnożnik za serię dni.",
                 "Rangi do zdobycia i cel tygodnia.",
                 "Awatary do odblokowania za zebrane diamenciki.",
+            ]),
+            ("Karta piłkarza", [
+                "Każdy zawodnik ma kartę jak w grach piłkarskich: szybkość, siła, skoczność, równowaga i wytrzymałość.",
+                "Każde ćwiczenie buduje konkretne cechy, a po treningu widać, ile punktów przybyło.",
+                "Karta przechodzi z brązu do srebra, złota i diamentu. Złoto to kilkanaście treningów, diament wymaga paru miesięcy regularnej pracy.",
+            ]),
+            ("Słowniczek ćwiczeń", [
+                "Przy każdym ćwiczeniu: jak je zrobić, po co i na co uważać.",
             ]),
             ("Test sprawności", [
                 "Co 14 dni krótki test: przysiady i pompki na kolanach w 30 sekund oraz deska na czas, mierzona przez aplikację.",
@@ -265,6 +283,11 @@ APLIKACJE = [
                 "Ustawienia aplikacji są chronione PIN-em rodzica, także gdy internet jest odblokowany.",
                 "Po podaniu PIN-u ustawienia są dostępne przez 10 minut.",
             ]),
+            ("Sprawdzone przez niezależny audyt", [
+                "Wersja 0.5.0 przeszła niezależny audyt, który szukał sposobów na obejście blokady. Wszystkie 11 znalezionych słabych miejsc jest poprawionych.",
+                "Ekrany ustawień daty, użytkowników, opcji programisty i Przestrzeni prywatnej w Androidzie 15 są zasłonięte do podania PIN-u.",
+                "Działa obok Family Link.",
+            ]),
             ("Prywatność", [
                 "Bez chmury, kont i zdalnego sterowania.",
                 "Aplikacja nie ma dostępu do internetu i nie zbiera żadnych danych.",
@@ -305,30 +328,36 @@ APLIKACJE = [
     {
         "slug": "styl-jazdy", "pakiet": "pl.leokodum.styljazdy", "nazwa": "Styl Jazdy", "tag": "Dla kierowców", "ikona": "ikona-styljazdy.png?v=1",
         "status": "test",
-        "krotko": "Ocena stylu jazdy kierowców w rodzinie lub firmie w skali 0–100.",
+        "krotko": "Ocena stylu jazdy kierowców w rodzinie lub firmie w skali 0-100.",
         "wstep": "Wybierz, kto jedzie, i ruszaj. Styl Jazdy ocenia przyspieszanie, hamowanie, zakręty, płynność i tempo, a potem porównuje kierowców w rodzinie lub firmie.",
         "sekcje": [
             ("Ocena każdej jazdy", [
-                "Wynik w skali 0–100 i wskazówka, co poprawić.",
+                "Wynik w skali 0-100 i wskazówka, co poprawić.",
                 "Osobne wyniki i ranking dla wielu kierowców.",
                 "Auta rozpoznawane po Bluetooth, więc wyniki są też osobno dla każdego auta.",
             ]),
             ("Pomiary", [
                 "Przeciążenia na żywo i rekordy.",
-                "Pomiar 0–100 km/h z międzyczasami, tylko na zamkniętym terenie.",
-                "Odcinkowe pomiary prędkości: komunikat głosowy przed odcinkiem, duże cyfry średniej i ile wolno jechać do końca.",
-                "Po odcinku wynik zostaje na ekranie, a limit na odcinku można poprawić, jeśli się zmienił.",
+                "Pomiar 0-100 km/h z międzyczasami, tylko na zamkniętym terenie.",
+                "Duży zegar na ekranie telefonu i w aucie.",
+            ]),
+            ("Odcinkowe pomiary prędkości", [
+                "Oficjalne odcinki z wykazu Głównego Inspektoratu Transportu Drogowego (GITD), z obowiązującymi limitami. Z subskrypcją pobierasz je dla całej Polski.",
+                "Komunikat głosowy ok. 10 sekund przed odcinkiem, duża średnia, odległość do końca i wynik po przejeździe.",
+                "Pomiar startuje na właściwym punkcie, a zjazd z odcinka przed końcem przerywa go z komunikatem.",
+                "Gdy masz zapas na średniej, aplikacja daje znać z przymrużeniem oka.",
             ]),
             ("Android Auto", [
-                "Ekran jazdy i odcinkowe pomiary prędkości na ekranie samochodu.",
+                "Średnia, limit i wynik odcinka na ekranie samochodu.",
+                "Pomiar można włączyć prosto z ekranu auta.",
             ]),
             ("Prywatność", [
-                "Wyniki zostają w telefonie.",
-                "Trasy nie zapisujemy.",
+                "Wyniki zostają w telefonie, trasy nie zapisujemy.",
+                "Odcinki wysyłamy do wspólnej bazy tylko za Twoją zgodą.",
                 "Wystarczy telefon w uchwycie.",
             ]),
         ],
-        "uwaga": "Wyniki pomiarów z telefonu są orientacyjne. Aplikacja będzie płatna w subskrypcji, z 7 dniami za darmo na start.",
+        "uwaga": "Wyniki pomiarów z telefonu są orientacyjne, a o prędkości zawsze decydują znaki i przepisy. Aplikacja jest płatna w subskrypcji: 7 dni za darmo, potem plan miesięczny albo roczny, do anulowania w każdej chwili w Sklepie Play.",
     },
     {
         "slug": "skaner-sieci", "pakiet": "pl.leokodum.skanersieci", "nazwa": "Skaner Sieci", "tag": "Dla domu i instalatorów", "ikona": "ikona-skanersieci.png?v=1",
@@ -375,15 +404,15 @@ APLIKACJE = [
             ("3-historia.png", "Wstęp: Rdzeń na dnie Ośrodka Zenit"), ("4-tytul.png", "Ekran tytułowy"),
             ("5-winda.png", "Winda i radio z Bazy"), ("6-zasady.png", "Zasady z lektorem: znajdźki"),
         ]),
-        "wstep": "Ośrodek Zenit milczy od 72 godzin. Agent Kret zjeżdża 34 poziomy pod ziemię, żeby wyłączyć Rdzeń — maszynę, która uczy się od ludzi. Strzelanka z widokiem z góry w duchu starych automatów, sterowana jednym kciukiem.",
+        "wstep": "Ośrodek Zenit milczy od 72 godzin. Agent Kret zjeżdża 34 poziomy pod ziemię, żeby wyłączyć Rdzeń - maszynę, która uczy się od ludzi. Strzelanka z widokiem z góry w duchu starych automatów, sterowana jednym kciukiem.",
         "sekcje": [
             ("Jeden kciuk", [
                 "Joystick w panelu pod planszą, palec nie zasłania akcji.",
-                "Broń celuje i strzela sama — ty wybierasz, gdzie stanąć, kiedy zrobić zryw i rzucić bombę.",
+                "Broń celuje i strzela sama - ty wybierasz, gdzie stanąć, kiedy zrobić zryw i rzucić bombę.",
             ]),
             ("34 poziomy w dół", [
                 "Na każdym piętrze karta dostępu, bez niej winda nie ruszy. Radar i strzałka wskażą drogę.",
-                "Biura, laboratoria, hale maszyn, komory izolacji i Rdzeń — każdy sektor ma swoich wrogów.",
+                "Biura, laboratoria, hale maszyn, komory izolacji i Rdzeń - każdy sektor ma swoich wrogów.",
             ]),
             ("Strażnicy szybu", [
                 "Mech-Strażnik, Królowa Roju, Prototyp X i sam Rdzeń.",
@@ -399,12 +428,12 @@ APLIKACJE = [
     {
         "slug": "trasa", "pakiet": "pl.leokodum.trasa", "nazwa": "Trasa", "tag": "Dla kierowców", "ikona": "ikona-trasa.png?v=1",
         "status": "wewnetrzny",
-        "krotko": "Radio internetowe i podcasty w samochodzie — grają przy zgaszonym ekranie telefonu.",
+        "krotko": "Radio internetowe i podcasty w samochodzie - grają przy zgaszonym ekranie telefonu.",
         "wstep": "Radio internetowe i podcasty do auta. Trasa gra przy zgaszonym ekranie, pokazuje tytuł utworu na radiu samochodowym i słucha przycisków na kierownicy.",
         "sekcje": [
             ("Tysiące stacji", [
                 "Popularne polskie stacje, gatunki i wyszukiwarka; można też dodać własny adres strumienia.",
-                "Ulubione pod ręką — „następny” i „poprzedni” na kierownicy przełączają między nimi.",
+                "Ulubione pod ręką - „następny” i „poprzedni” na kierownicy przełączają między nimi.",
             ]),
             ("W każdym aucie", [
                 "Radio z Bluetooth: tytuł, wykonawca i stacja na ekranie radia, przyciski na kierownicy.",
@@ -424,12 +453,12 @@ APLIKACJE = [
     {
         "slug": "blisko", "pakiet": "pl.leokodum.blisko", "nazwa": "Blisko", "tag": "Dla rodziców", "ikona": "ikona-blisko.png?v=1",
         "status": "wewnetrzny", "bez_testuj": True,
-        "krotko": "Rodzic widzi, gdzie są dzieci — jawnie, za zgodą i z szyfrowaniem od telefonu do telefonu.",
-        "wstep": "Blisko to aplikacja rodzicielska do udostępniania lokalizacji w rodzinie. Rodzic widzi na mapie swoje dzieci, a dziecko wie, że jego lokalizację widzą rodzice — telefon pokazuje to stałym powiadomieniem.",
+        "krotko": "Rodzic widzi, gdzie są dzieci - jawnie, za zgodą i z szyfrowaniem od telefonu do telefonu.",
+        "wstep": "Blisko to aplikacja rodzicielska do udostępniania lokalizacji w rodzinie. Rodzic widzi na mapie swoje dzieci, a dziecko wie, że jego lokalizację widzą rodzice - telefon pokazuje to stałym powiadomieniem.",
         "sekcje": [
             ("Dla rodzica", [
                 "Mapa z pozycją, baterią i czasem ostatniego raportu każdego dziecka.",
-                "„Pokaż teraz” — prośba o świeżą pozycję.",
+                "„Pokaż teraz” - prośba o świeżą pozycję.",
                 "Historia pobytów z wybranego dnia: trasa i miejsca, w których telefon był dłużej.",
                 "Powiadomienia, gdy telefon dziecka wyłączy lokalizację, zostanie wyłączony albo długo milczy.",
             ]),
