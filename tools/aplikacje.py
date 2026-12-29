@@ -312,7 +312,7 @@ APLIKACJE = [
         "slug": "szatnia-pro",
         "seo_tytul": "Aplikacja dla trenera piłki nożnej: Szatnia Pro",
         "seo_opis": "Kadra, treningi, powołania, tablica taktyczna i mecz na żywo z dwiema kamerami. Aplikacja dla trenera piłki nożnej, od dzieci po seniorów.", "pakiet": "pl.leokodum.szatniapro", "nazwa": "Szatnia Pro", "tag": "Dla trenerów piłki nożnej", "ikona": "ikona-szatniapro.png?v=1",
-        "status": "wewnetrzny", "film": "O35yNIdf53Q",
+        "status": "test", "film": "O35yNIdf53Q",
         "krotko": "Asystent trenera piłkarskiego: kadra, powołania, tablica taktyczna i mecz na żywo z kamerami.",
         "zrzuty": zrzuty("szatnia-pro/sklep", [
             ("1-powolania.png", "Powołania przez WhatsApp lub SMS"), ("2-tablica.png", "Tablica: podania, biegi, rywale"),
