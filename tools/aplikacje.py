@@ -323,12 +323,17 @@ APLIKACJE = [
                 "Bez kont i reklam. Dane drużyny i nagrania zostają w telefonach.",
             ]),
         ],
-        "uwaga": "Abonament przez Google Play: pierwsze 7 dni za darmo, potem miesięcznie albo rocznie. Darmowe wersje: Szatnia i Filmagia.",
+        "uwaga": "Abonament przez Google Play: pierwsze 7 dni za darmo, potem miesięcznie albo rocznie.",
     },
     {
         "slug": "styl-jazdy", "pakiet": "pl.leokodum.styljazdy", "nazwa": "Styl Jazdy", "tag": "Dla kierowców", "ikona": "ikona-styljazdy.png?v=1",
         "status": "test",
         "krotko": "Ocena stylu jazdy kierowców w rodzinie lub firmie w skali 0-100.",
+        "zrzuty": zrzuty("styl-jazdy/sklep", [
+            ("1-drive.png", "Ocena stylu jazdy na żywo"), ("2-opp.png", "Odcinek: średnia, limit i dystans"),
+            ("3-launch.png", "0-100 km/h z międzyczasami"), ("4-g.png", "Przeciążenia i rekordy"),
+            ("5-drivers.png", "Ranking kierowców"),
+        ]),
         "wstep": "Wybierz, kto jedzie, i ruszaj. Styl Jazdy ocenia przyspieszanie, hamowanie, zakręty, płynność i tempo, a potem porównuje kierowców w rodzinie lub firmie.",
         "sekcje": [
             ("Ocena każdej jazdy", [
@@ -413,10 +418,12 @@ APLIKACJE = [
             ("34 poziomy w dół", [
                 "Na każdym piętrze karta dostępu, bez niej winda nie ruszy. Radar i strzałka wskażą drogę.",
                 "Biura, laboratoria, hale maszyn, komory izolacji i Rdzeń - każdy sektor ma swoich wrogów.",
+                "Po każdym piętrze wybierasz w windzie jedno z trzech ulepszeń, np. tarczę, rykoszet, magnes albo szybsze strzelanie.",
             ]),
             ("Strażnicy szybu", [
                 "Mech-Strażnik, Królowa Roju, Prototyp X i sam Rdzeń.",
                 "Po każdym bossie punkt kontrolny i więcej zdrowia.",
+                "Gra zapisuje misję na początku każdego piętra. Po zamknięciu wracasz na to samo piętro, z punktami i ulepszeniami.",
             ]),
             ("Historia z lektorem", [
                 "Wstęp i zasady czytane przez lektora, radio z Bazy w każdej windzie.",
