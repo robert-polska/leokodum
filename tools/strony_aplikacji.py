@@ -13,10 +13,10 @@ KORZEN = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 e = html.escape
 ADRES = "https://leokodum.pl/"
 # Strony, których nie ma jeszcze na głównej - nie trafiają do sitemap.xml.
-UKRYTE = {"matlogika", "trasa", "blisko"}
+UKRYTE = {"matlogika", "trasa", "blisko", "odplyw", "ostoja"}
 # Strony pisane ręcznie (generator ich nie tworzy), ale mają być w sitemap.xml i w linkach.
 RECZNE = [{"slug": "szatnia", "nazwa": "Szatnia", "tag": "Dla trenerów drużyn dziecięcych", "ikona": "ikona-szatnia.png?v=1"}]
-GRY = {"kafelki", "test-iq", "matlogika", "minus34"}
+GRY = {"kafelki", "test-iq", "matlogika", "minus34", "odplyw", "ostoja"}
 
 
 def seo(url, opis, obraz, ld=None, duzy=False):

@@ -179,7 +179,7 @@ APLIKACJE = [
     },
     {
         "slug": "matlogika", "pakiet": "pl.leokodum.matlogika", "nazwa": "Matlogika", "tag": "Dla uczniów klas 1-8", "ikona": "ikona-matlogika.png?v=1",
-        "status": "sprawdzanie",
+        "status": "test",
         "krotko": "Matematyka i logika bez końca: zadania, ixcoiny, rangi i codzienna skrzynia.",
         "wstep": "Matematyka i logika dla szkoły podstawowej, która nie ma mety. Zadania płyną bez końca, trudność dopasowuje się do dziecka, a za dobre rozwiązania są ixcoiny i coraz wyższe rangi.",
         "zrzuty": zrzuty("matlogika/sklep", [
@@ -454,7 +454,7 @@ APLIKACJE = [
     },
     {
         "slug": "trasa", "pakiet": "pl.leokodum.trasa", "nazwa": "Trasa", "tag": "Dla kierowców", "ikona": "ikona-trasa.png?v=1",
-        "status": "wewnetrzny",
+        "status": "test",
         "krotko": "Radio internetowe i podcasty w samochodzie - grają przy zgaszonym ekranie telefonu.",
         "wstep": "Radio internetowe i podcasty do auta. Trasa gra przy zgaszonym ekranie, pokazuje tytuł utworu na radiu samochodowym i słucha przycisków na kierownicy.",
         "sekcje": [
@@ -476,6 +476,67 @@ APLIKACJE = [
             ]),
         ],
         "uwaga": "Bez reklam, bez kont i logowania. Stacje pochodzą z publicznego katalogu radio-browser.info.",
+    },
+    {
+        "slug": "odplyw", "pakiet": "pl.leokodum.odplyw", "nazwa": "Odpływ", "tag": "Gra strategiczna", "ikona": "ikona-odplyw.png?v=1",
+        "status": "test",
+        "krotko": "Nurkowanie w zatopionym mieście i osada na tratwach. Strategia bez przemocy.",
+        "zrzuty": zrzuty("odplyw/sklep", [
+            ("1-wstep.png", "Wstęp: osada na tratwach i zatopione miasto"), ("2-wyprawa.png", "Wyprawa do zatopionego supermarketu"),
+            ("3-siega.png", "Zbieranie do siatki, zapas powietrza"), ("4-glebiej.png", "Schodzenie głębiej"),
+            ("6-raport.png", "Raport po turze"),
+        ]),
+        "wstep": "Świat zalała woda. Z miasta zostały dachy, a pod falami wciąż leżą sklepy, magazyny i apteki. Prowadzisz Przystań, osadę na tratwach, i wysyłasz nurków po wszystko, czego ludzie potrzebują do życia.",
+        "sekcje": [
+            ("Wyprawy pod wodę", [
+                "Nurek schodzi pomieszczenie po pomieszczeniu. Stuknij przedmiot, a podpłynie i włoży go do siatki.",
+                "Powietrze się kończy, a siatka ma ograniczone miejsce. Im głębiej, tym cenniejsze łupy, ale powrót też kosztuje.",
+                "Rekiny nie atakują, ale trzeba je ostrożnie omijać.",
+            ]),
+            ("Pływy i pory roku", [
+                "Przy niskiej wodzie otwierają się najgłębsze, najbogatsze ruiny. Prognoza pływów podpowiada, kiedy płynąć.",
+                "Jesienią osada potrzebuje paliwa do ogrzewania, a w sztormy głębia jest zamknięta.",
+            ]),
+            ("Rywal i trudne decyzje", [
+                "Szara Mewa, ekipa Kapitana Rdzy, licytuje wraki i podkupuje nurków. Możesz ją wyprzedzić, przechytrzyć albo jej pomóc.",
+                "Każdy wybór zmienia zaufanie mieszkańców osady.",
+            ]),
+            ("Kampania", [
+                "Dwie plansze uczą gry, potem czeka 18 tur do Wielkiego Sztormu i Falochron do zbudowania na czas.",
+                "Trzy poziomy trudności, osiągnięcia i rangi. Polski lektor i muzyka.",
+            ]),
+        ],
+        "uwaga": "Bez reklam, bez zakupów w aplikacji, bez internetu. Gra nie zbiera żadnych danych.",
+    },
+    {
+        "slug": "ostoja", "pakiet": "pl.leokodum.ostoja", "nazwa": "Ostoja", "tag": "Gra strategiczna", "ikona": "ikona-ostoja.png?v=1",
+        "status": "test",
+        "krotko": "Osada nad jeziorem po kataklizmie. Zdobywasz teren i bronisz się nocą: spryt zamiast przemocy.",
+        "zrzuty": zrzuty("ostoja/sklep", [
+            ("1-start.png", "Ekran startowy"), ("2-mapa.png", "Ostoja: ludzie przy pracy, spiżarnia i nowe pola"),
+            ("3-wyprawa.png", "Kogo wysłać: czas wyprawy i łup"), ("4-oboz.png", "Obóz: kucharka i budowlaniec"),
+            ("5-dolina.png", "Wielka dolina i inne grupy"),
+        ]),
+        "wstep": "Po kataklizmie garstka ludzi zakłada osadę nad jeziorem. Wysyłasz ich na ryby, polowanie i po jagody, zajmujesz nowe pola i bronisz się nocą przed sąsiadami. Czas płynie także wtedy, gdy gra jest zamknięta.",
+        "sekcje": [
+            ("Każdy ma swój fach", [
+                "Ola łowi ryby dwa razy szybciej, Jan tropi zwierzynę i nie chybia, Staszek i Kasia zbierają jagody i grzyby.",
+                "Przy każdej osobie widać, ile potrwa wyprawa i co przyniesie.",
+            ]),
+            ("Czas płynie", [
+                "Doba trwa 10 minut. Zlecasz pracę i wracasz, kiedy chcesz: ludzie sami ruszają na kolejne wyprawy.",
+                "Powiadomienia dają znać, gdy ktoś wróci albo gdy złodziej zakrada się do obozu.",
+            ]),
+            ("Bez przemocy", [
+                "Rywalizacja to spryt: nocny wypad po worek jedzenia, warty, dzwonki i pościg za złodziejem.",
+                "Nikt nie ginie. Złapany trafia do niewoli i wraca po wykupie albo sam ucieka.",
+            ]),
+            ("Obóz i rozwój", [
+                "Kucharka gotuje i wędzi, budowlaniec stawia wędzarnię, większe kosze i dzwonki.",
+                "Na kolejnych planszach zagroda, oswajanie kóz i koni, a dalej łódź i morze.",
+            ]),
+        ],
+        "uwaga": "Bez reklam, bez zakupów w aplikacji, bez internetu. Grafika: papierowa wycinanka LeoKodum.",
     },
     {
         "slug": "blisko", "pakiet": "pl.leokodum.blisko", "nazwa": "Blisko", "tag": "Dla rodziców", "ikona": "ikona-blisko.png?v=1",
