@@ -14,6 +14,8 @@ e = html.escape
 ADRES = "https://leokodum.pl/"
 # Strony, których nie ma jeszcze na głównej - nie trafiają do sitemap.xml.
 UKRYTE = {"matlogika", "trasa", "blisko"}
+# Strony pisane ręcznie (generator ich nie tworzy), ale mają być w sitemap.xml i w linkach.
+RECZNE = [{"slug": "szatnia", "nazwa": "Szatnia", "tag": "Dla trenerów drużyn dziecięcych", "ikona": "ikona-szatnia.png?v=1"}]
 GRY = {"kafelki", "test-iq", "matlogika", "minus34"}
 
 
@@ -30,14 +32,40 @@ def seo(url, opis, obraz, ld=None, duzy=False):
 <meta name="twitter:card" content="{'summary_large_image' if duzy else 'summary'}">{ld_html}"""
 
 
+def tytul(app):
+    return app.get("seo_tytul") or f"{app['nazwa']} - LeoKodum"
+
+
+def opis(app):
+    return app.get("seo_opis") or app["krotko"]
+
+
+def inne(app):
+    """Linki do pozostałych aplikacji: najpierw z tej samej grupy (tag), potem kolejne z listy."""
+    lista = [a for a in APLIKACJE + RECZNE if a["slug"] != app["slug"] and a["slug"] not in UKRYTE]
+    pocz = next((i for i, a in enumerate(APLIKACJE) if a["slug"] == app["slug"]), 0)
+    lista = lista[pocz:] + lista[:pocz]
+    slowo = app["tag"].split()[1] if " " in app["tag"] else ""
+    lista.sort(key=lambda a: slowo not in a["tag"].split())
+    poz = "\n".join(f'        <a class="btn ghost" href="../{a["slug"]}/">{e(a["nazwa"])}</a>' for a in lista[:4])
+    return f"""  <section class="sec">
+    <div class="wrap">
+      <h2>Inne aplikacje LeoKodum</h2>
+      <div class="t-btns" style="justify-content:flex-start">
+{poz}
+      </div>
+    </div>
+  </section>"""
+
+
 def seo_app(app):
     url = f"{ADRES}{app['slug']}/"
     ikona = ADRES + "assets/" + app["ikona"].split("?")[0]
     ld = {"@context": "https://schema.org", "@type": "MobileApplication", "name": app["nazwa"],
-          "description": app["krotko"], "url": url, "image": ikona, "operatingSystem": "Android",
+          "description": opis(app), "url": url, "image": ikona, "operatingSystem": "Android",
           "applicationCategory": "GameApplication" if app["slug"] in GRY else "UtilitiesApplication",
           "inLanguage": "pl", "author": {"@type": "Organization", "name": "LeoKodum", "url": ADRES}}
-    return f'<meta property="og:title" content="{e(app["nazwa"])} - LeoKodum">\n' + seo(url, app["krotko"], ikona, ld)
+    return f'<meta property="og:title" content="{e(tytul(app))}">\n' + seo(url, opis(app), ikona, ld)
 
 
 def sekcje(app):
@@ -115,8 +143,8 @@ def strona(app):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(app['nazwa'])} - LeoKodum</title>
-<meta name="description" content="{e(app['krotko'])}">
+<title>{e(tytul(app))}</title>
+<meta name="description" content="{e(opis(app))}">
 {seo_app(app)}
 <link rel="icon" type="image/png" href="../assets/favicon.png">
 <link rel="stylesheet" href="../assets/style.css?v=8">
@@ -163,6 +191,8 @@ def strona(app):
       <p class="links">{polityka}</p>
     </div>
   </section>
+
+{inne(app)}
 </main>
 
 <footer class="foot">
@@ -311,7 +341,7 @@ for app in APLIKACJE:
     print("ok", app["slug"])
 
 with open(os.path.join(KORZEN, "sitemap.xml"), "w", encoding="utf-8") as f:
-    adresy = [ADRES, ADRES + "testuj/"] + [f"{ADRES}{a['slug']}/" for a in APLIKACJE if a["slug"] not in UKRYTE]
+    adresy = [ADRES, ADRES + "testuj/"] + [f"{ADRES}{a['slug']}/" for a in APLIKACJE + RECZNE if a["slug"] not in UKRYTE]
     f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
     f.writelines(f"  <url><loc>{u}</loc></url>\n" for u in adresy)
     f.write("</urlset>\n")

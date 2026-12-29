@@ -16,7 +16,9 @@ def zrzuty(katalog, pliki):
 
 APLIKACJE = [
     {
-        "slug": "opp-assist", "pakiet": "pl.leokodum.oppassist", "nazwa": "OPP Assist", "tag": "Dla kierowców", "ikona": "ikona-opp.png?v=2",
+        "slug": "opp-assist",
+        "seo_tytul": "Odcinkowy pomiar prędkości: aplikacja OPP Assist",
+        "seo_opis": "Aplikacja na odcinkowy pomiar prędkości. Liczy średnią prędkość z GPS, daje sygnał przed odcinkiem i podpowiada, ile możesz jechać. Działa z Android Auto.", "pakiet": "pl.leokodum.oppassist", "nazwa": "OPP Assist", "tag": "Dla kierowców", "ikona": "ikona-opp.png?v=2",
         "status": "test",
         "krotko": "Pilnuje średniej prędkości na odcinkowym pomiarze prędkości.",
         "zrzuty": zrzuty("opp-assist/sklep", [
@@ -54,7 +56,9 @@ APLIKACJE = [
         "uwaga": "Bez reklam, bez kont i logowania. Średnia jest liczona z prędkości GPS, więc nie skacze przy słabym sygnale. Aplikacja nie zastępuje uwagi kierowcy: zawsze przestrzegaj przepisów i znaków drogowych.",
     },
     {
-        "slug": "mecz", "pakiet": "pl.leokodum.mecz", "nazwa": "Mecz", "tag": "Dla rodziców i trenerów", "ikona": "ikona-mecz.png?v=2",
+        "slug": "mecz",
+        "seo_tytul": "Nagrywanie meczu z wynikiem na filmie: aplikacja Mecz",
+        "seo_opis": "Nagraj mecz dziecka telefonem z tablicą wyniku, nazwami drużyn i czasem gry od razu w filmie. Bez montażu po meczu. Aplikacja na Androida.", "pakiet": "pl.leokodum.mecz", "nazwa": "Mecz", "tag": "Dla rodziców i trenerów", "ikona": "ikona-mecz.png?v=2",
         "status": "test", "poziome": True,
         "zrzuty": zrzuty("mecz/sklep", [
             ("1-nagrywanie.png", "Nagrywanie z przyciskami GOL i zegarem"), ("2-gol.png", "Po bramce: wynik miga, można cofnąć"),
@@ -91,7 +95,9 @@ APLIKACJE = [
         "uwaga": "Najlepiej nagrywać w poziomie, z telefonem na statywie lub uchwycie.",
     },
     {
-        "slug": "kafelki", "pakiet": "pl.leokodum.kafelki", "nazwa": "Kafelki", "tag": "Dla przedszkolaków", "ikona": "ikona-kafelki.png?v=2",
+        "slug": "kafelki",
+        "seo_tytul": "Gra dla dzieci 3-6 lat na Androida: Kafelki | LeoKodum",
+        "seo_opis": "Spokojna gra dla przedszkolaka: kolory, kształty, liczenie i balony. Pięć trybów zabawy, polskie polecenia głosowe, bez reklam i bez przegrywania.", "pakiet": "pl.leokodum.kafelki", "nazwa": "Kafelki", "tag": "Dla przedszkolaków", "ikona": "ikona-kafelki.png?v=2",
         "status": "test",
         "krotko": "Spokojna, wesoła gra dla dzieci w wieku 3-6 lat: kolory, kształty, liczenie i balony.",
         "wstep": "Spokojna, wesoła gra dla dzieci w wieku 3-6 lat. Pięć trybów zabawy, a w każdym kafelki z buziami, które kołyszą się i mrugają. Za postępy dziecko dostaje naklejki, rangi i awatary. Tu nie da się przegrać.",
@@ -130,7 +136,9 @@ APLIKACJE = [
         "uwaga": "Polecenia głosowe korzystają z polskiego syntezatora mowy w telefonie.",
     },
     {
-        "slug": "test-iq", "pakiet": "pl.leokodum.testiq", "nazwa": "Test IQ na wesoło", "tag": "Dla dzieci i dorosłych", "ikona": "ikona-testiq.png?v=1",
+        "slug": "test-iq",
+        "seo_tytul": "Test IQ na wesoło: łamigłówki dla dzieci i dorosłych",
+        "seo_opis": "Łamigłówki logiczne ułożone jak w teście inteligencji, w trzech zeszytach wiekowych. Na końcu wynik i profil zdolności. Zabawa, nie diagnoza.", "pakiet": "pl.leokodum.testiq", "nazwa": "Test IQ na wesoło", "tag": "Dla dzieci i dorosłych", "ikona": "ikona-testiq.png?v=1",
         "status": "test",
         "krotko": "Łamigłówki ułożone jak w prawdziwym teście inteligencji, w trzech zeszytach wiekowych.",
         "wstep": "Łamigłówki ułożone jak w prawdziwym teście inteligencji. Każda dobra odpowiedź podnosi poziom trudności, a na końcu dostajesz wynik w skali IQ, krzywą wyników i profil zdolności.",
@@ -205,7 +213,9 @@ APLIKACJE = [
         "uwaga": "Ixcoiny to punkty w grze: nie da się ich kupić ani wymienić na pieniądze. Lektor i muzyka są zapisane w aplikacji, więc działa bez internetu.",
     },
     {
-        "slug": "niko-19", "pakiet": "pl.leokodum.niko19", "nazwa": "Niko 19", "tag": "Dla młodych sportowców", "ikona": "ikona-torpedo.png?v=3",
+        "slug": "niko-19",
+        "seo_tytul": "Trening dla dzieci w domu: aplikacja Niko 19 | LeoKodum",
+        "seo_opis": "Codzienny trening dla młodych sportowców: 36 ćwiczeń z obrazkami, rangi, test sprawności co dwa tygodnie i rady o jedzeniu. Aplikacja na Androida.", "pakiet": "pl.leokodum.niko19", "nazwa": "Niko 19", "tag": "Dla młodych sportowców", "ikona": "ikona-torpedo.png?v=3",
         "status": "test", "kwadratowe": True,
         "krotko": "Codzienny trening dla dzieci z diamencikami, rangami, testem sprawności i radami o jedzeniu sportowca.",
         "wstep": "Codzienny trening dla młodych sportowców. Krótkie ćwiczenia jedno po drugim, każde z obrazkiem pokazującym poprawną technikę. Za każdy trening dziecko zbiera diamenciki, rangi i nowe awatary, a co dwa tygodnie sprawdza w teście sprawności, ile już potrafi.",
@@ -255,7 +265,9 @@ APLIKACJE = [
         "uwaga": "Ćwicz w bezpiecznym miejscu, z wolną przestrzenią wokół. Przy bólu lub urazie przerwij trening.",
     },
     {
-        "slug": "kids-locknet", "pakiet": "pl.leokodum.kidslocknet", "nazwa": "Kids LockNet", "tag": "Dla rodziców", "ikona": "ikona-kidslocknet.png?v=1",
+        "slug": "kids-locknet",
+        "seo_tytul": "Blokada internetu na telefonie dziecka: Kids LockNet",
+        "seo_opis": "Zablokuj internet i hotspot na telefonie dziecka z Androidem. Harmonogram i odblokowanie tylko PIN-em rodzica. Zobacz, jak działa Kids LockNet.", "pakiet": "pl.leokodum.kidslocknet", "nazwa": "Kids LockNet", "tag": "Dla rodziców", "ikona": "ikona-kidslocknet.png?v=1",
         "status": "test", "film": "GIfikOUxhIA",
         "krotko": "Blokada internetu i hotspotu na telefonie dziecka, odblokowanie tylko PIN-em rodzica.",
         "wstep": "Ochrona rodzicielska, która blokuje cały internet na telefonie dziecka, także udostępnianie go przez hotspot. Odblokować może tylko rodzic, wpisując PIN na tym telefonie.",
@@ -297,7 +309,9 @@ APLIKACJE = [
         "uwaga": "Blokadę da się obejść, np. przez tryb awaryjny lub reset telefonu. Zapomnianego PIN-u nie da się przywrócić. Podczas rozmów ekran pozostaje odsłonięty, a na nakładce jest przycisk połączenia alarmowego.",
     },
     {
-        "slug": "szatnia-pro", "pakiet": "pl.leokodum.szatniapro", "nazwa": "Szatnia Pro", "tag": "Dla trenerów piłki nożnej", "ikona": "ikona-szatniapro.png?v=1",
+        "slug": "szatnia-pro",
+        "seo_tytul": "Aplikacja dla trenera piłki nożnej: Szatnia Pro",
+        "seo_opis": "Kadra, treningi, powołania, tablica taktyczna i mecz na żywo z dwiema kamerami. Aplikacja dla trenera piłki nożnej, od dzieci po seniorów.", "pakiet": "pl.leokodum.szatniapro", "nazwa": "Szatnia Pro", "tag": "Dla trenerów piłki nożnej", "ikona": "ikona-szatniapro.png?v=1",
         "status": "wewnetrzny", "film": "O35yNIdf53Q",
         "krotko": "Asystent trenera piłkarskiego: kadra, powołania, tablica taktyczna i mecz na żywo z kamerami.",
         "zrzuty": zrzuty("szatnia-pro/sklep", [
@@ -326,7 +340,9 @@ APLIKACJE = [
         "uwaga": "Abonament przez Google Play: pierwsze 7 dni za darmo, potem miesięcznie albo rocznie.",
     },
     {
-        "slug": "styl-jazdy", "pakiet": "pl.leokodum.styljazdy", "nazwa": "Styl Jazdy", "tag": "Dla kierowców", "ikona": "ikona-styljazdy.png?v=1",
+        "slug": "styl-jazdy",
+        "seo_tytul": "Ocena stylu jazdy kierowcy: aplikacja Styl Jazdy",
+        "seo_opis": "Aplikacja ocenia styl jazdy w skali 0-100: przyspieszanie, hamowanie, zakręty i płynność. Porównanie kierowców w rodzinie lub firmie, Android Auto.", "pakiet": "pl.leokodum.styljazdy", "nazwa": "Styl Jazdy", "tag": "Dla kierowców", "ikona": "ikona-styljazdy.png?v=1",
         "status": "test",
         "krotko": "Ocena stylu jazdy kierowców w rodzinie lub firmie w skali 0-100.",
         "zrzuty": zrzuty("styl-jazdy/sklep", [
@@ -365,7 +381,9 @@ APLIKACJE = [
         "uwaga": "Wyniki pomiarów z telefonu są orientacyjne, a o prędkości zawsze decydują znaki i przepisy. Aplikacja jest płatna w subskrypcji: 7 dni za darmo, potem plan miesięczny albo roczny, do anulowania w każdej chwili w Sklepie Play.",
     },
     {
-        "slug": "skaner-sieci", "pakiet": "pl.leokodum.skanersieci", "nazwa": "Skaner Sieci", "tag": "Dla domu i instalatorów", "ikona": "ikona-skanersieci.png?v=1",
+        "slug": "skaner-sieci",
+        "seo_tytul": "Skaner sieci Wi-Fi na Androida: kto jest w Twojej sieci",
+        "seo_opis": "Sprawdź, jakie urządzenia są podłączone do Twojego Wi-Fi, co jest zagrożeniem i jak to poprawić. Skan sieci lokalnej i raport PDF z telefonu.", "pakiet": "pl.leokodum.skanersieci", "nazwa": "Skaner Sieci", "tag": "Dla domu i instalatorów", "ikona": "ikona-skanersieci.png?v=1",
         "status": "test",
         "krotko": "Urządzenia w sieci, stan Wi-Fi, możliwe zagrożenia i raport PDF.",
         "zrzuty": zrzuty("skaner-sieci/sklep", [
@@ -401,7 +419,9 @@ APLIKACJE = [
         "uwaga": "Skanuj tylko sieci, którymi zarządzasz lub na które masz zgodę właściciela.",
     },
     {
-        "slug": "minus34", "pakiet": "pl.leokodum.minus34", "nazwa": "Minus 34", "tag": "Gra zręcznościowa", "ikona": "ikona-minus34.png?v=1",
+        "slug": "minus34",
+        "seo_tytul": "Minus 34: strzelanka na Androida bez reklam i internetu",
+        "seo_opis": "Strzelanka z widokiem z góry, sterowana jednym kciukiem. Agent Kret zjeżdża 34 poziomy pod ziemię. Bez reklam, bez zakupów, działa offline.", "pakiet": "pl.leokodum.minus34", "nazwa": "Minus 34", "tag": "Gra zręcznościowa", "ikona": "ikona-minus34.png?v=1",
         "status": "test",
         "krotko": "Strzelanka z widokiem z góry: agent Kret zjeżdża 34 poziomy pod ziemię, żeby wyłączyć Rdzeń.",
         "zrzuty": zrzuty("minus34/sklep", [
